@@ -1,0 +1,1 @@
+A sophisticated differential robot capable of consistently maintaining high-accuracy movement using an EKF + MPC-based control architecture for use in the 2027 Science Olympiad Electric Vehicle Competition.
